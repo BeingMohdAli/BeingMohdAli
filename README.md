@@ -1,6 +1,6 @@
 <h1 align="center">Hi there👋</h1>
 
-<p align="center"><i>Backend engineer exploring how scalable systems are built with Java & Spring Boot — and how GenAI is reshaping the way we build them.</i></p>
+<p align="center"><i>Backend engineer exploring how scalable systems are built with Java & Spring Boot — and how Gen AI is reshaping the way we build them.</i></p>
 
 <p align="center">
   <a href="mailto:mohdalisaad868@gmail.com">
